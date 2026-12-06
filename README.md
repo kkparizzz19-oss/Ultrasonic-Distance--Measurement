@@ -8,7 +8,7 @@ To understand how ultrasonic sensors can measure the distance between an object 
 
 ## Components
 - Arduino board
-- Ultrasonic sensor (HC-SR04, if this is the sensor you used)
+- Ultrasonic sensor (HC-SR04)
 - Jumper wires
 - Breadboard (if required)
 
